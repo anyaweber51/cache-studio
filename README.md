@@ -1,2 +1,5 @@
 # cache-studio
-Lightweight Erlang utilities and helpers (cache-studio)
+
+Lightweight `Erlang` utilities maintained by @anyaweber51.
+
+- Focus: Building practical automation for small engineering teams.
